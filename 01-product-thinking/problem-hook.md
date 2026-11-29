@@ -8,7 +8,7 @@
 
 **Path:** _StreamLine Spotlight (B2C) · RouteLogic Velocity (B2B) · my own initiative_
 
-Because I was told to 
+xx
 
 ## 2. The strategic crisis
 
