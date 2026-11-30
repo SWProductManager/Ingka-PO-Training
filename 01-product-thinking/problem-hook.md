@@ -6,33 +6,27 @@
 
 ## 1. Chosen scenario
 
-**Path:** _StreamLine Spotlight (B2C) · RouteLogic Velocity (B2B) · my own initiative_
-
-xx
+**Path:**  RouteLogic
 
 ## 2. The strategic crisis
 
-_The big-picture business risk. If the company does nothing for 12 months, what happens to its market position?_
-
-> If we do nothing for 12 months, the company will…
+If we do nothing for 12 months, the company will likely lose its largest enterprise account to a leaner competitor, and that loss will set the story for every renewal after it.
 
 ## 3. The moment of misery
 
-_The specific point where the product fails the user, forcing a manual workaround (Google, spreadsheets, group texts, a competitor)._
-
-> The user is currently forced to…
+The user is currently forced to leave the app at the exact moment the fleet needs it most: when a route changes mid-shift.
 
 ## 4. Problem hook
 
-_One urgent sentence fusing the business risk and the user pain, your pitch for why this is the most important thing to work on right now._
-
-> We must solve [business risk] by addressing [user pain]…
+We must solve the risk of losing our largest enterprise account, and the market's view of RouteLogic as a back-office burden, by addressing the moment drivers and dispatchers abandon the app for WhatsApp because it can't keep up with a live route.
 
 ## 5. Value proposition
 
-_Who it's for, the new value, and why it's urgent to launch now._
+Who it's for: Drivers and dispatchers at regional delivery fleets, the 95% who use RouteLogic every day to run live operations, not to report on them.
 
-> For **[who]**, we will **[value]** because **[urgent why]**.
+The new value: Enterprise power, frontline speed. RouteLogic Velocity makes every core action one tap and keeps routes in sync in real time, even with no signal. Every advanced capability is still there for the people who need it, and out of the way of the people who don't. The live route becomes the one place everyone trusts, so the WhatsApp group, the texts and the paper manifest are no longer needed.
+
+Why now: A competitor is inside our largest account right now, and it's winning on speed. Each week the shadow systems run, they get more embedded, the data behind our reporting gets weaker, and "administrative burden" sticks harder as the description of us. We have one renewal cycle to prove we're the fastest tool on the market before a customer proves it for us by leaving.
 
 ## 6. Cold-read self-review
 
