@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RouteLogic Velocity · Roadmap</title>
+<style>
+  :root{
+    --ink:#1d2330;--muted:#5b6475;--line:#e3e6ec;--bg:#f6f7f9;--card:#fff;
+    --brand:#0f6e56;--brand-soft:#e1f5ee;
+    --qw:#1f8a4c;--qw-bg:#e3f5ea;
+    --mp:#1d5fa8;--mp-bg:#e4effb;
+    --fi:#9a6a0b;--fi-bg:#fbf0d9;
+    --ts:#b3322b;--ts-bg:#fbe6e4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.45}
+  header{background:var(--card);border-bottom:1px solid var(--line);padding:28px 32px 20px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.02em;color:var(--brand);font-size:13px;text-transform:uppercase}
+  .brand .dot{width:10px;height:10px;border-radius:50%;background:var(--brand)}
+  h1{margin:6px 0 4px;font-size:28px}
+  .sub{color:var(--muted);margin:0 0 16px;max-width:880px}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+  .pill{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px}
+  .pill b{color:var(--brand)}
+  .metric{background:var(--brand-soft);border-color:#b6e4d2}
+  .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .controls span{font-size:13px;color:var(--muted);margin-right:4px}
+  .filter{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;color:var(--ink)}
+  .filter.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .search{margin-left:auto;border:1px solid var(--line);border-radius:8px;padding:7px 12px;font-size:14px;min-width:220px}
+  main{padding:24px 32px 48px;max-width:1400px;margin:0 auto}
+  .lanes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .lane{background:#eef0f4;border-radius:14px;padding:16px;min-height:200px}
+  .lane h2{margin:0;font-size:15px;letter-spacing:.06em}
+  .lane .when{color:var(--muted);font-size:13px;margin:2px 0 4px}
+  .lane .count{font-size:12px;color:var(--muted);margin-bottom:12px}
+  .lane.now{border-top:4px solid var(--brand)}
+  .lane.next{border-top:4px solid #6b7fd7}
+  .lane.later{border-top:4px solid #9aa3b2}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px;cursor:pointer;transition:box-shadow .15s,transform .15s}
+  .card:hover{box-shadow:0 4px 14px rgba(20,30,50,.08);transform:translateY(-1px)}
+  .card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+  .card h3{margin:0;font-size:15px}
+  .card .id{font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.04em}
+  .card p{margin:6px 0 0;font-size:13.5px;color:var(--muted)}
+  .badge{font-size:11px;font-weight:700;border-radius:999px;padding:3px 9px;white-space:nowrap}
+  .b-qw{color:var(--qw);background:var(--qw-bg)}
+  .b-mp{color:var(--mp);background:var(--mp-bg)}
+  .b-fi{color:var(--fi);background:var(--fi-bg)}
+  .b-ts{color:var(--ts);background:var(--ts-bg)}
+  .details{display:none;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:13px}
+  .card.open .details{display:block}
+  .scores{display:flex;gap:14px;margin-bottom:6px}
+  .bar{display:flex;gap:3px;margin-top:3px}
+  .bar i{width:14px;height:6px;border-radius:2px;background:var(--line)}
+  .bar.v i.on{background:var(--brand)}
+  .bar.e i.on{background:#7a8396}
+  .origin{color:var(--muted)}
+  .hidden{display:none}
+  .empty{font-size:13px;color:var(--muted);font-style:italic;padding:8px 2px}
+  .cut{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .cut h2{margin:0 0 4px;font-size:15px;letter-spacing:.06em}
+  .cut .when{color:var(--muted);font-size:13px;margin:0 0 12px}
+  .cutrow{display:grid;grid-template-columns:60px 1.1fr auto 2.2fr;gap:14px;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+  .cutrow:first-of-type{border-top:none}
+  .cutrow .name{font-weight:600;text-decoration:line-through;text-decoration-color:#c9ced8}
+  .cutrow .why{color:var(--muted);font-size:13.5px}
+  .legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:22px;font-size:12.5px;color:var(--muted)}
+  footer{text-align:center;color:var(--muted);font-size:12px;padding:0 0 32px}
+  @media (max-width:960px){.lanes{grid-template-columns:1fr}.search{margin-left:0;width:100%}.cutrow{grid-template-columns:50px 1fr;}.cutrow .why{grid-column:1/-1}}
+  @media print{body{background:#fff}.controls{display:none}.card .details{display:block}.card:hover{box-shadow:none;transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="dot"></span>RouteLogic Velocity</div>
+  <h1>Velocity roadmap</h1>
+  <p class="sub">Win back the frontline without losing enterprise power. Fix the doorstep first, then the live route, then everything else.</p>
+  <div class="meta">
+    <div class="pill metric"><b>Primary metric:</b> share of stops drivers complete in the app, on the spot</div>
+    <div class="pill"><b>Team:</b> 2 engineers · 1 designer · 1 CS lead</div>
+    <div class="pill"><b>Pilot:</b> 4 weeks · 3 accounts</div>
+  </div>
+  <div class="controls">
+    <span>Show:</span>
+    <button class="filter active" data-q="all">All</button>
+    <button class="filter" data-q="qw">Quick Win</button>
+    <button class="filter" data-q="mp">Major Project</button>
+    <button class="filter" data-q="fi">Fill-In</button>
+    <button class="filter" data-q="ts">Time Sinker</button>
+    <input class="search" id="search" type="search" placeholder="Search features…" aria-label="Search features">
+  </div>
+</header>
+
+<main>
+  <div class="lanes">
+    <section class="lane now"><h2>NOW</h2><div class="when">Pilot · 4 weeks · 3 accounts</div><div class="count" id="c-now"></div><div id="now"></div></section>
+    <section class="lane next"><h2>NEXT</h2><div class="when">GA release · weeks 5–8</div><div class="count" id="c-next"></div><div id="next"></div></section>
+    <section class="lane later"><h2>LATER</h2><div class="when">Backlog</div><div class="count" id="c-later"></div><div id="later"></div></section>
+  </div>
+
+  <section class="cut">
+    <h2>CUT LIST</h2>
+    <p class="when">Deliberately not building. Each one fails the Primary Metric test.</p>
+    <div id="cut"></div>
+  </section>
+
+  <div class="legend">
+    <span><span class="badge b-qw">Quick Win</span> high value, low effort</span>
+    <span><span class="badge b-mp">Major Project</span> high value, high effort</span>
+    <span><span class="badge b-fi">Fill-In</span> low value, low effort</span>
+    <span><span class="badge b-ts">Time Sinker</span> low value, high effort</span>
+    <span>Click a card for value, effort and source.</span>
+  </div>
+</main>
+<footer>RouteLogic Velocity · Value scored against the driver Primary Metric · Effort is an estimate to validate with engineering</footer>
+
+<script>
+const Q={qw:"Quick Win",mp:"Major Project",fi:"Fill-In",ts:"Time Sinker"};
+const items=[
+  {lane:"now",id:"V1",name:"One-tap Mark Delivered",q:"qw",v:5,e:1,origin:"BUG-2055 · UXR-01",why:"The top frontline complaint. Three screens become one tap, which moves the Primary Metric directly."},
+  {lane:"now",id:"B6",name:"Route-change push alerts",q:"qw",v:5,e:2,origin:"M2 Interview · BUG-2044",why:"Drivers hear about a route change the moment it lands, so they stop working from a stale route. Route changes only, no compliance noise."},
+  {lane:"now",id:"V2",name:"Fix large-route crash",q:"mp",v:5,e:4,origin:"BUG-2031 · UXR-03",why:"Critical. A crash wipes the route and sends drivers back to paper and phone calls, so the pilot can't succeed without this."},
+  {lane:"now",id:"V3",name:"Upload confirmation and retry queue",q:"qw",v:4,e:2,origin:"BUG-2061 · UXR-07",why:"Ends silent photo failures and triple retakes at the doorstep."},
+  {lane:"next",id:"V4",name:"Real-time route sync",q:"mp",v:5,e:4,origin:"BUG-2044 · BUG-2072 · UXR-02",why:"Push alerts only help if the change arrives in seconds, not 8 to 15 minutes. This also fixes the dispatcher's lagging board."},
+  {lane:"next",id:"V5",name:"Offline-first stop list",q:"mp",v:5,e:4,origin:"BUG-2050 · UXR-06",why:"Unblocks rural routes and removes the reason drivers screenshot their day."},
+  {lane:"next",id:"B1",name:"One-click compliance checklist",q:"mp",v:4,e:3,origin:"M3 Data",why:"Collapses the most friction-heavy core driver step (14.6 min). Needs Legal sign-off on proof-of-delivery rules first."},
+  {lane:"next",id:"V6",name:"Driver home screen: core actions pinned",q:"qw",v:4,e:2,origin:"BUG-2079 · UXR-11",why:"Puts Start Route and Mark Delivered back where drivers use them 30 times a day."},
+  {lane:"later",id:"V7",name:"Saved local route overrides",q:"fi",v:3,e:2,origin:"BUG-2068 · UXR-05",why:"Lets drivers' local knowledge stick, but daily overrides are an annoyance, not abandonment."},
+  {lane:"later",id:"V8",name:"GPS arrival tuning",q:"fi",v:3,e:2,origin:"BUG-2085",why:"Makes the Primary Metric itself more accurate in dense urban areas."},
+  {lane:"later",id:"B3",name:"Shift handoff wizard",q:"fi",v:2,e:2,origin:"M2 UXR",why:"Saves coordinators real time (~6.8 min/day) but doesn't change driver completion."},
+  {lane:"later",id:"B9",name:"Compliance audit trail export",q:"fi",v:1,e:2,origin:"Legal / CS",why:"Pull forward only if a pilot contract requires it. Otherwise it waits."},
+  {lane:"later",id:"B10",name:"In-app coordinator training",q:"fi",v:1,e:2,origin:"CS",why:"Revisit once Velocity has simplified what coordinators need training on."},
+  {lane:"later",id:"B5",name:"Step progress indicator",q:"fi",v:1,e:1,origin:"M3 Funnel",why:"Cheap polish for a later dispatcher pass."},
+  {lane:"cut",id:"B2",name:"Smart daily report auto-fill",q:"ts",v:2,e:4,origin:"M3 Data",why:"AI accuracy and trust work for a back-office task that never reaches the doorstep."},
+  {lane:"cut",id:"B4",name:"Mobile-first coordinator dashboard",q:"ts",v:2,e:5,origin:"M2 Journey",why:"The dispatcher's problem is stale data, not screen size. Real-time sync fixes it; a rebuild doesn't."},
+  {lane:"cut",id:"B8",name:"Fleet analytics manager view",q:"ts",v:1,e:4,origin:"Sales",why:"Serves the group already best served (86% use financial reporting). The opposite of Velocity."},
+  {lane:"cut",id:"B7",name:"Contextual AI ETA display",q:"fi",v:1,e:2,origin:"M3 Adoption",why:"ETAs aren't a driver job. 11% adoption is a signal to stop investing, not to push harder."}
+];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const bar=(n,cls)=>`<div class="bar ${cls}">${[1,2,3,4,5].map(i=>`<i class="${i<=n?"on":""}"></i>`).join("")}</div>`;
+function card(it){
+  return `<article class="card" data-q="${it.q}" data-text="${esc((it.name+" "+it.why+" "+it.id).toLowerCase())}" tabindex="0">
+    <div class="top"><div><div class="id">${it.id}</div><h3>${esc(it.name)}</h3></div><span class="badge b-${it.q}">${Q[it.q]}</span></div>
+    <p>${esc(it.why)}</p>
+    <div class="details"><div class="scores"><div>Value ${it.v}/5${bar(it.v,"v")}</div><div>Effort ${it.e}/5${bar(it.e,"e")}</div></div><div class="origin">Source: ${esc(it.origin)}</div></div>
+  </article>`;
+}
+function cutRow(it){
+  return `<div class="cutrow" data-q="${it.q}" data-text="${esc((it.name+" "+it.why+" "+it.id).toLowerCase())}">
+    <span class="id" style="font-size:12px;color:var(--muted);font-weight:600">${it.id}</span>
+    <span class="name">${esc(it.name)}</span>
+    <span class="badge b-${it.q}">${Q[it.q]} · V${it.v} E${it.e}</span>
+    <span class="why">${esc(it.why)}</span>
+  </div>`;
+}
+["now","next","later"].forEach(l=>{
+  const list=items.filter(i=>i.lane===l);
+  document.getElementById(l).innerHTML=list.length?list.map(card).join(""):'<div class="empty">Nothing here yet.</div>';
+});
+document.getElementById("cut").innerHTML=items.filter(i=>i.lane==="cut").map(cutRow).join("");
+let activeQ="all",term="";
+function apply(){
+  document.querySelectorAll(".card,.cutrow").forEach(el=>{
+    const ok=(activeQ==="all"||el.dataset.q===activeQ)&&(!term||el.dataset.text.includes(term));
+    el.classList.toggle("hidden",!ok);
+  });
+  ["now","next","later"].forEach(l=>{
+    const n=document.querySelectorAll(`#${l} .card:not(.hidden)`).length;
+    const t=items.filter(i=>i.lane===l).length;
+    document.getElementById("c-"+l).textContent=`${n} of ${t} items`;
+  });
+}
+document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));
+  b.classList.add("active");activeQ=b.dataset.q;apply();
+}));
+document.getElementById("search").addEventListener("input",e=>{term=e.target.value.trim().toLowerCase();apply();});
+document.addEventListener("click",e=>{const c=e.target.closest(".card");if(c)c.classList.toggle("open");});
+document.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("card")){e.preventDefault();e.target.classList.toggle("open");}});
+apply();
+</script>
+</body>
+</html>
