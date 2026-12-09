@@ -1,12 +1,7 @@
 # AI Synthesis — Product Health & Insights Summary
 
-## Responses
-
-- **Moment of misery / red flag #1:** _(not filled in)_
-- **Moment of misery / red flag #2:** _(not filled in)_
-- **Moment of misery / red flag #3:** _(not filled in)_
-- **Product Health & Insights Summary** _Product Health & Insights Summary
-Executive summary
+- **Product Health & Insights Summary** 
+**Executive summary**
 
 The product's admin and reporting layer is a real strength and the reason customers buy it. The daily driver experience is a different story: crashes, slow sync and buried core actions mean the frontline no longer trusts the app. The result is that drivers and dispatchers now rely on WhatsApp, texts and paper manifests, adoption is falling, and at least one enterprise renewal is at risk.
 
