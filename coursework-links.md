@@ -23,7 +23,7 @@
 
 [GTM Plan - worked example](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%206%20-%20Sample%20GTM%20Launch%20Plan.html)
 
-[A/B Experiment - Guide](A/B Experiment - Guide)
+[A/B Experiment - Builder]([A/B Experiment - Guide](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%205%20-%20Experiment%20Brief%20Builder.html))
 
 [Experiment brief builder](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%205%20-%20Experiment%20Brief%20Builder.html)
 
