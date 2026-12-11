@@ -26,3 +26,7 @@
 [A/B Experiment - Guide](A/B Experiment - Guide)
 
 [Experiment brief builder](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%205%20-%20Experiment%20Brief%20Builder.html)
+
+### FINAL PRESENTATION BUILDER
+
+[Final Presentation](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%206%20-%20Final%20Presentation%20Generator.html)
