@@ -15,7 +15,7 @@
 
 [PRD to Prototype Lab Guide](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%204%20-%20Exercise%202%20Guide.html)
 
-[PRD/ Prototype Builder](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%204%20-%20PRD%20Builder.html))
+[PRD/ Prototype Builder](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%204%20-%20PRD%20Builder.html)
 
 ### **DAY 4: GTM and Experimentation**
 
