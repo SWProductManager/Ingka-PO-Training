@@ -18,14 +18,17 @@
 [PRD/ Prototype Builder](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%204%20-%20PRD%20Builder.html)
 
 ### **DAY 4: GTM and Experimentation**
+[GTM Launch Plan - Lab Guide](https://github.com/SWProductManager/Ingka-PO-Training/blob/main/coursework-links.md)
 
 [GTM Launch Plan Builder](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%206%20-%20GTM%20Launch%20Plan%20Builder.html)
 
 [GTM Plan - worked example](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%206%20-%20Sample%20GTM%20Launch%20Plan.html)
 
+[A/B Experiment - Lab Guide](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%205%20-%20Exercise%20Guide.html)
+
 [A/B Experiment - Builder](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%205%20-%20Experiment%20Brief%20Builder.html)
 
-[Experiment brief builder](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%205%20-%20Experiment%20Brief%20Builder.html)
+
 
 ### FINAL PRESENTATION BUILDER
 
