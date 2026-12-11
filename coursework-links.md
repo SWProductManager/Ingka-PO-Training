@@ -2,6 +2,16 @@
 
 ## Coursework Links
 
+### DEFINE YOUR PROBLEM - AND THE VALUE OF SOLVING IT
+
+[Draft your Problem Hook and Value Prop](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%201%20-%20Exercise%202%20Guide.html)
+
+[Leverage AI Synthesis for Discovery](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%202%20-%20Exercise%201%20Guide.html)
+
+[Map Your Journey - your product's competitive edge](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%202%20-%20Exercise%202%20Guide.html)
+
+[Formulate your hypothesis](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%203%20-%20Exercise%20Guide.html)
+
 
 ### **ROADMAP, PRDs and PROTOTYPES**
 
@@ -17,7 +27,7 @@
 
 [PRD/ Prototype Builder](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%204%20-%20PRD%20Builder.html)
 
-### **DAY 4: GTM and Experimentation**
+### GTM and EXPERIMENTATION**
 [GTM Launch Plan - Lab Guide](https://github.com/SWProductManager/Ingka-PO-Training/blob/main/coursework-links.md)
 
 [GTM Launch Plan Builder](https://app.productschool.com/lms/student/content/pmc.ingka%402026.1/outputs/enterprise/ingka/pmc/2026.1/Modules/Module%206%20-%20GTM%20Launch%20Plan%20Builder.html)
